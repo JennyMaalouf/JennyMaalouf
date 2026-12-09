@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jenny Maalouf</h1>
 
-<h3 align="center">Data/AI Engineer @ Aurobay</h3>
+<h3 align="center">Software Developer @ Aurobay</h3>
 
 - 🇸🇪 I came to Sweden in 2023 to write my Master's thesis in Data Science at **Aurobay**
 - 💼 I'm currently working as a Data/AI Engineer at **Aurobay**
